@@ -157,7 +157,7 @@ p { margin: 0 0 var(--tga-s-3); }
 
 a {
   color: var(--tga-gold-deep);
-  text-decoration: none;
+  text-decoration: none;  
   border-bottom: 1px solid currentColor;
   transition: color var(--tga-dur-fast);
 }
